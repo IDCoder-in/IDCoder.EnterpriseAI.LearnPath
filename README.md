@@ -10,7 +10,7 @@ Install .NET 10, Git, and an editor before Module 01. Start Docker services and 
 
 1. Install the tools in [Install the required software](#install-the-required-software).
 2. Clone the module repository from the links below.
-3. Start the Docker services in [Configure Docker services](#configure-docker-services) when the module needs them.
+3. Create or start the Docker services in [Configure Docker services](#configure-docker-services) when the module needs them.
 4. Set the environment variables in [Configure environment variables](#configure-environment-variables).
 5. Open the module repository.
 6. Read the module `README.md`.
@@ -118,7 +118,32 @@ SQL Server Management Studio, Azure Data Studio, or `psql` can help you inspect 
 
 ## Configure Docker services
 
-Create the shared LearnPath containers once. If a container already exists, start it instead of creating it again.
+Start Docker Desktop and wait until the engine is running. Confirm it with `docker version`.
+
+On a first-time setup, create each container with the `docker run` commands below. `docker run` pulls the image if it is not already on the machine, then creates and starts the container. A separate `docker pull` is optional. Connection details for each service follow after the start commands.
+
+`docker start` works only after that container already exists. On a machine that has never created the container, `docker start learnpath-sql` fails with `No such container`.
+
+First-time create commands:
+
+```powershell
+docker run -d --name learnpath-sql -e "ACCEPT_EULA=Y" -e "MSSQL_SA_PASSWORD=LearnPath!2026" -p 1433:1433 mcr.microsoft.com/mssql/server:2022-latest
+docker run -d --name learnpath-pg -e "POSTGRES_PASSWORD=LearnPath!2026" -e "POSTGRES_USER=learnpath" -p 5432:5432 postgres:16
+docker run -d --name learnpath-redis -p 6379:6379 redis:7
+docker run -d --name learnpath-mongo -p 27017:27017 mongo:7
+docker run -d --name learnpath-rabbit -p 5672:5672 -p 15672:15672 rabbitmq:3
+docker run -d --name learnpath-ollama -p 11434:11434 ollama/ollama
+docker exec learnpath-ollama ollama pull llama3.2:1b
+docker exec learnpath-ollama ollama pull nomic-embed-text
+docker exec learnpath-ollama ollama pull moondream
+docker run -d --name learnpath-pgvector -e POSTGRES_USER=learnpath -e POSTGRES_PASSWORD=LearnPath!2026 -e POSTGRES_DB=learnpath -p 5433:5432 pgvector/pgvector:pg16
+docker run -d --name learnpath-redis-stack -p 6380:6379 redis/redis-stack-server:latest
+docker run -d --name learnpath-azurite -p 10000:10000 mcr.microsoft.com/azure-storage/azurite azurite-blob --blobHost 0.0.0.0
+```
+
+Wait until Ollama is running before the `ollama pull` commands. The first image pulls can take several minutes.
+
+After the containers exist, later sessions can start them with:
 
 ```powershell
 docker start learnpath-sql
@@ -132,7 +157,7 @@ docker start learnpath-redis-stack
 docker start learnpath-azurite
 ```
 
-If a start command reports that the container does not exist, create it with the matching command below.
+If `docker run` reports that the container name is already in use, start the existing container instead of creating it again.
 
 ### SQL Server 2022
 
