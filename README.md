@@ -380,7 +380,7 @@ If `sqlcmd` is not in that SQL Server image path, confirm the container is healt
 | 03 | Docker, `learnpath-sql`, `learnpath-pg`, `learnpath-redis`, `learnpath-mongo` |
 | 04 | Module 03 tools, `learnpath-rabbit` |
 | 05–07 | .NET 10 SDK, Groq or OpenAI or Ollama; OpenAI or `nomic-embed-text` for embeddings; `moondream` for image labs |
-| 08–10 | Embedding provider, `learnpath-pgvector`, `learnpath-redis-stack`; Azure AI Search only for the Azure search lab |
+| 08–10 | Embedding provider, `learnpath-sql`, `learnpath-pgvector`, `learnpath-redis`, `learnpath-ollama`; Azure AI Search only for the Azure search lab |
 | 11–14 | Chat provider: Groq, OpenAI, or Ollama with tool calling |
 | 15 | .NET 10 SDK |
 | 16 | Azure CLI, Docker, Azurite, Functions Core Tools; Azure subscription for optional cloud deploys |
