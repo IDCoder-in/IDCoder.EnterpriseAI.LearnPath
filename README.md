@@ -381,6 +381,7 @@ If `sqlcmd` is not in that SQL Server image path, confirm the container is healt
 | 04 | Module 03 tools, `learnpath-rabbit` |
 | 05–07 | .NET 10 SDK, Docker, `learnpath-sql`, `learnpath-redis`, `learnpath-ollama`; Groq or OpenAI or Ollama; OpenAI or `nomic-embed-text` for embeddings; `moondream` for image labs |
 | 08–10 | Embedding provider, `learnpath-sql`, `learnpath-pgvector`, `learnpath-redis`, `learnpath-ollama`; Azure AI Search only for the Azure search lab |
+| 10.1 | .NET 10 SDK, Docker, `learnpath-qdrant`, `learnpath-ollama` with `bge-m3` and `qwen2.5:7b` (or `llama3.2:3b`); Groq or OpenAI optional |
 | 11–14 | Chat provider, Docker, `learnpath-sql`, `learnpath-ollama`; Module 14 Lab 08 also needs `learnpath-pgvector` |
 | 15 | .NET 10 SDK |
 | 16 | Azure CLI, Docker, Azurite, Functions Core Tools; Azure subscription for optional cloud deploys |
@@ -446,6 +447,7 @@ Complete the modules in this order.
 8. [Module 08 – Embeddings and Vector Search](https://github.com/IDCoder-in/IDCoder.EnterpriseAI.Module08.EmbeddingsAndVectorSearch)
 9. [Module 09 – Retrieval-Augmented Generation](https://github.com/IDCoder-in/IDCoder.EnterpriseAI.Module09.RAGEngineering)
 10. [Module 10 – Advanced RAG Engineering](https://github.com/IDCoder-in/IDCoder.EnterpriseAI.Module10.AdvancedRAG)
+    - [Module 10.1 – Question Bank RAG Application (mini project)](https://github.com/IDCoder-in/IDCoder.EnterpriseAI.Module10.1.QuestionbankRAGApplication)
 
 ### Phase 4 – Agentic AI and MCP
 
@@ -481,6 +483,7 @@ Complete the modules in this order.
 | 08 | `IDCoder.EnterpriseAI.Module08.EmbeddingsAndVectorSearch` |
 | 09 | `IDCoder.EnterpriseAI.Module09.RAGEngineering` |
 | 10 | `IDCoder.EnterpriseAI.Module10.AdvancedRAG` |
+| 10.1 | `IDCoder.EnterpriseAI.Module10.1.QuestionbankRAGApplication` |
 | 11 | `IDCoder.EnterpriseAI.Module11.AIAgentFundamentals` |
 | 12 | `IDCoder.EnterpriseAI.Module12.MicrosoftAgentFramework` |
 | 13 | `IDCoder.EnterpriseAI.Module13.MCPEngineering` |
