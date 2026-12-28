@@ -383,6 +383,8 @@ If `sqlcmd` is not in that SQL Server image path, confirm the container is healt
 | 08–10 | Embedding provider, `learnpath-sql`, `learnpath-pgvector`, `learnpath-redis`, `learnpath-ollama`; Azure AI Search only for the Azure search lab |
 | 10.1 | .NET 10 SDK, Docker, `learnpath-qdrant`, `learnpath-ollama` with `bge-m3` and `qwen2.5:7b` (or `llama3.2:3b`); Groq or OpenAI optional |
 | 11–14 | Chat provider, Docker, `learnpath-sql`, `learnpath-ollama`; Module 14 Lab 08 also needs `learnpath-pgvector` |
+| 13.1 | .NET 10 SDK, Node.js 20+ (MCP Inspector), an MCP host (VS Code with GitHub Copilot, Claude Code or Claude Desktop); Groq, OpenAI or `learnpath-ollama` with `qwen2.5:3b` for the agent labs; Docker for the container lab |
+| 14.1 | .NET 10 SDK; Groq (recommended), OpenAI or `learnpath-ollama` with `qwen2.5:3b`; the Module 13.1 server for the MCP part of Lab 10 |
 | 15 | .NET 10 SDK |
 | 16 | Azure CLI, Docker, Azurite, Functions Core Tools; Azure subscription for optional cloud deploys |
 | 17 | Git, GitHub CLI, Docker, Docker Compose; Azure only for optional cloud monitoring |
@@ -454,7 +456,9 @@ Complete the modules in this order.
 11. [Module 11 – AI Agent Fundamentals](https://github.com/IDCoder-in/IDCoder.EnterpriseAI.Module11.AIAgentFundamentals)
 12. [Module 12 – Microsoft Agent Framework](https://github.com/IDCoder-in/IDCoder.EnterpriseAI.Module12.MicrosoftAgentFramework)
 13. [Module 13 – Model Context Protocol](https://github.com/IDCoder-in/IDCoder.EnterpriseAI.Module13.MCPEngineering)
+    - [Module 13.1 – Platform Ops MCP Server (mini project)](https://github.com/IDCoder-in/IDCoder.EnterpriseAI.Module13.1.PlatformOpsMCPServer)
 14. [Module 14 – Multi-Agent Enterprise Systems](https://github.com/IDCoder-in/IDCoder.EnterpriseAI.Module14.MultiAgentSystems)
+    - [Module 14.1 – Incident Response Multi-Agent System (mini project)](https://github.com/IDCoder-in/IDCoder.EnterpriseAI.Module14.1.IncidentResponseAgents)
 
 ### Phase 5 – Enterprise Cloud, System Design and DevOps
 
@@ -487,7 +491,9 @@ Complete the modules in this order.
 | 11 | `IDCoder.EnterpriseAI.Module11.AIAgentFundamentals` |
 | 12 | `IDCoder.EnterpriseAI.Module12.MicrosoftAgentFramework` |
 | 13 | `IDCoder.EnterpriseAI.Module13.MCPEngineering` |
+| 13.1 | `IDCoder.EnterpriseAI.Module13.1.PlatformOpsMCPServer` |
 | 14 | `IDCoder.EnterpriseAI.Module14.MultiAgentSystems` |
+| 14.1 | `IDCoder.EnterpriseAI.Module14.1.IncidentResponseAgents` |
 | 15 | `IDCoder.EnterpriseAI.Module15.EnterpriseSystemDesign` |
 | 16 | `IDCoder.EnterpriseAI.Module16.AzureAndCloudEngineering` |
 | 17 | `IDCoder.EnterpriseAI.Module17.DevOpsSecurityAndObservability` |
