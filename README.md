@@ -379,10 +379,10 @@ If `sqlcmd` is not in that SQL Server image path, confirm the container is healt
 | 02 | Module 01 tools, HTTP client such as `curl.exe` |
 | 03 | Docker, `learnpath-sql`, `learnpath-pg`, `learnpath-redis`, `learnpath-mongo` |
 | 04 | Module 03 tools, `learnpath-rabbit` |
-| 05–07 | .NET 10 SDK, Docker, `learnpath-sql`, `learnpath-redis`, `learnpath-ollama`; Groq or OpenAI or Ollama; OpenAI or `nomic-embed-text` for embeddings; `moondream` for image labs |
-| 08–10 | Embedding provider, `learnpath-sql`, `learnpath-pgvector`, `learnpath-redis`, `learnpath-ollama`; Azure AI Search only for the Azure search lab |
+| 05–07 | .NET 10 SDK, Docker, `learnpath-ollama` with `qwen2.5:3b` (chat), `nomic-embed-text` (embeddings) and `moondream` (image labs); Groq or OpenAI optional |
+| 08–10 | .NET 10 SDK, Docker, `learnpath-ollama` with `nomic-embed-text` (embeddings) and `qwen2.5:3b` (chat); `learnpath-pgvector` only for Lab 08-05, `learnpath-redis-stack` only for Lab 08-07, Azure AI Search only for Lab 08-06; Groq or OpenAI optional |
 | 10.1 | .NET 10 SDK, Docker, `learnpath-qdrant`, `learnpath-ollama` with `bge-m3` and `qwen2.5:7b` (or `llama3.2:3b`); Groq or OpenAI optional |
-| 11–14 | Chat provider, Docker, `learnpath-sql`, `learnpath-ollama`; Module 14 Lab 08 also needs `learnpath-pgvector` |
+| 11–14 | .NET 10 SDK, Docker, `learnpath-ollama` with `qwen2.5:3b` (chat); `nomic-embed-text` only for Lab 14-08, Node.js only for the optional MCP Inspector step in Lab 13-02; Groq or OpenAI optional |
 | 13.1 | .NET 10 SDK, Node.js 20+ (MCP Inspector), an MCP host (VS Code with GitHub Copilot, Claude Code or Claude Desktop); Groq, OpenAI or `learnpath-ollama` with `qwen2.5:3b` for the agent labs; Docker for the container lab |
 | 14.1 | .NET 10 SDK; Groq (recommended), OpenAI or `learnpath-ollama` with `qwen2.5:3b`; the Module 13.1 server for the MCP part of Lab 10 |
 | 15 | .NET 10 SDK |
